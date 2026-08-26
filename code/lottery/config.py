@@ -1,0 +1,18 @@
+from pathlib import Path
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+DATA_DIR = PROJECT_ROOT / "data"
+OUTPUT_DIR = PROJECT_ROOT / "output" / "lottery_ticket"
+
+BATCH_SIZE = 60
+LEARNING_RATE = 0.0012
+MOMENTUM = 0.9
+MAX_EPOCHS = 30
+VAL_SIZE = 10_000
+PRUNING_RATE = 0.2
+N_ITERATIONS = 8
+SEEDS = [0, 1, 2, 3, 4]
+STATS_SEED = 20260802
+BOOTSTRAP_N = 2000
+RANDOM_SEED_OFFSET = 10_000
+MODELS = ("LeNet300100", "Conv2")

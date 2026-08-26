@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+code/data/
+results/*.pkl
+*.gz
+*.zip
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+/data/
+/output/
